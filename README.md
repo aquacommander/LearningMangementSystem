@@ -94,18 +94,6 @@ We welcome contributions to make this project even better! Here's how you can he
 
 ---
 
-## 🐛 Bug Reporting & Suggestions
-
-- Found a bug? [Open an issue](https://github.com/RishBroProMax/Learning-Management-System/issues).
-- Have a suggestion? Share your ideas by creating an issue.
-
----
-
-## 📜 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
 
 ## 🙌 Acknowledgements
 
